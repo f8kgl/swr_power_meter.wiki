@@ -4,7 +4,7 @@ Cette page rassemble l'ensemble de la documentation du projet :
 -Spécifications
 Ce document contient les spécifications du SWR POWER Meter F8KGL
 
---V0.7
+[V0.7](https://github.com/f8kgl/swr_power_meter/blob/master/doc/SWR_POWER_METER_F8KGL_specifications.xhtml)
 
 --V0.8
 
